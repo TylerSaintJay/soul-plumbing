@@ -1,0 +1,72 @@
+{
+    "brand": {
+        "name": "Soul Plumbing - Certified Plumbing",
+        "slogan": "Plumbing with Precision, Service with Heart",
+        "logo": "/logo.png",
+        "colors": {
+            "primary": "#6AB43E",
+            "secondary": "#3EABC4",
+            "accent": "#4A8C2A"
+        }
+    },
+    "contact": {
+        "phone": "+27 74 944 1608",
+        "email": "info@soulplumbing.co.za",
+        "address": "3 Summerdale Close, Jukskei Park, Randburg, 2188"
+    },
+    "services": [
+        {
+            "title": "Burst Pipes & Leak Detection",
+            "description": "Expert leak detection and rapid response for burst pipes to minimize water damage.",
+            "category": "Plumbing",
+            "icon": "Search",
+            "highlight": true
+        },
+        {
+            "title": "Geyser & Hot Water",
+            "description": "24/7 geyser repairs, thermal element replacement, and solar geyser installations.",
+            "category": "Energy",
+            "icon": "Flame",
+            "dark": true
+        },
+        {
+            "title": "Drain & Sewer Services",
+            "description": "High-pressure jetting, CCTV drain inspections, and mechanical unblocking.",
+            "category": "Drainage",
+            "icon": "Droplets"
+        },
+        {
+            "title": "Emergency Plumbing",
+            "description": "24/7 rapid response for all urgent plumbing disasters across Randburg & Sandton.",
+            "category": "Emergency",
+            "icon": "Clock"
+        },
+        {
+            "title": "Water Delivery & Infrastructure",
+            "description": "Potable bulk water delivery, automated backup systems, and specialized filtration.",
+            "category": "Water",
+            "icon": "Wrench",
+            "accent": true
+        }
+    ],
+    "testimonials": [
+        {
+            "name": "Sarah Jenkins",
+            "text": "They came out to assess our pipes with a camera inspection... their service was absolutely lovely from start to finish. They were professional, punctual, and explained everything clearly.",
+            "location": "Randburg",
+            "rating": 5
+        },
+        {
+            "name": "David Mokoena",
+            "text": "The thermal leak detection saved us thousands in unnecessary renovations. Highly recommend Soul Plumbing.",
+            "location": "Sandton",
+            "rating": 5
+        },
+        {
+            "name": "Liezel van der Merwe",
+            "text": "Excellent service and friendly staff. Thank you for assisting on a Sunday. Best plumbers in Johannesburg.",
+            "location": "Johannesburg",
+            "rating": 5
+        }
+    ]
+}
